@@ -40,17 +40,17 @@
     "url": "https://register.conuhacks.io",
     "icon": "https://icons.duckduckgo.com/ip3/register.conuhacks.io.ico",
     "slug": "con-u-hacks-registration",
-    "status": "up",
+    "status": "down",
     "uptime": "54.07%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "92.79%",
+    "uptimeMonth": "93.71%",
     "uptimeYear": "96.03%",
     "time": 570,
-    "timeDay": 650,
-    "timeWeek": 494,
-    "timeMonth": 593,
-    "timeYear": 635,
+    "timeDay": 334,
+    "timeWeek": 435,
+    "timeMonth": 575,
+    "timeYear": 633,
     "dailyMinutesDown": {
       "2026-11-06": 294,
       "2026-11-05": 1440,
@@ -67,7 +67,8 @@
       "2026-10-25": 1440,
       "2026-10-24": 1440,
       "2026-10-23": 1440,
-      "2026-10-22": 389
+      "2026-10-22": 389,
+      "2026-12-04": 0
     }
   }
 ]
