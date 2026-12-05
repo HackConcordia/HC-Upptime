@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 440,
-    "timeDay": 439,
-    "timeWeek": 430,
-    "timeMonth": 453,
-    "timeYear": 425,
+    "timeDay": 342,
+    "timeWeek": 427,
+    "timeMonth": 430,
+    "timeYear": 424,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 430,
-    "timeDay": 314,
-    "timeWeek": 416,
-    "timeMonth": 402,
-    "timeYear": 416,
+    "time": 431,
+    "timeDay": 510,
+    "timeWeek": 439,
+    "timeMonth": 404,
+    "timeYear": 417,
     "dailyMinutesDown": {}
   },
   {
@@ -41,15 +41,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/register.conuhacks.io.ico",
     "slug": "con-u-hacks-registration",
     "status": "down",
-    "uptime": "54.07%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptime": "54.05%",
+    "uptimeDay": "28.29%",
+    "uptimeWeek": "89.76%",
     "uptimeMonth": "93.71%",
-    "uptimeYear": "96.03%",
-    "time": 570,
-    "timeDay": 334,
-    "timeWeek": 435,
-    "timeMonth": 575,
+    "uptimeYear": "95.84%",
+    "time": 569,
+    "timeDay": 83,
+    "timeWeek": 383,
+    "timeMonth": 577,
     "timeYear": 633,
     "dailyMinutesDown": {
       "2026-11-06": 294,
@@ -68,7 +68,8 @@
       "2026-10-24": 1440,
       "2026-10-23": 1440,
       "2026-10-22": 389,
-      "2026-12-04": 0
+      "2026-12-05": 11,
+      "2026-12-04": 1021
     }
   }
 ]
